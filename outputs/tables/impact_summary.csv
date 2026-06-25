@@ -1,0 +1,10 @@
+metric,value
+region_day_rows,22667.0
+matched_region_day_rows,0.0
+missing_denominator_region_day_rows,22667.0
+population_weighted_alert_hours,
+school_person_hours,
+work_person_hours_scenario_10,
+work_person_hours_scenario_25,
+work_person_hours_scenario_50,
+work_person_hours_scenario_75,

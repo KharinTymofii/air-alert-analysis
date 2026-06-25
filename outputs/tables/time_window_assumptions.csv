@@ -1,0 +1,5 @@
+metric,definition,assumption
+day_alert_hours,Overlap between alert intervals and 06:00-22:00 local time.,"06:00:00-22:00:00, Europe/Kyiv"
+night_alert_hours,Alert interval duration outside the day window.,"Outside 06:00:00-22:00:00, Europe/Kyiv"
+work_alert_hours,Overlap between alert intervals and weekday work window.,"Mon-Fri 09:00:00-18:00:00, Europe/Kyiv"
+school_alert_hours,Overlap between alert intervals and weekday school window.,"Mon-Fri 08:30:00-15:00:00, Europe/Kyiv"

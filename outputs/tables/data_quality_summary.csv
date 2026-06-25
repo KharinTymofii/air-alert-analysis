@@ -1,0 +1,2 @@
+source_file_name,row_count,min_started_at,max_started_at,unique_oblast_count,missing_started_at_count,missing_finished_at_count,invalid_interval_count,duplicate_interval_count
+official_data_en.csv,130055,2022-03-15 18:10:34+02:00,2026-06-23 23:12:29+03:00,25,0,0,0,129842

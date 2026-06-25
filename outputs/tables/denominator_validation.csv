@@ -1,0 +1,6 @@
+issue,row_count
+missing_expected_oblast,0
+unexpected_oblast,0
+duplicate_oblast,0
+missing_numeric_denominator,25
+non_positive_denominator,0

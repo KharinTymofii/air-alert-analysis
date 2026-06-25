@@ -154,6 +154,18 @@ app/dashboard.html
 You can open that file directly in a browser; it is a static HTML page and does
 not require a web server.
 
+To serve it locally at the expected URL, run this from the repository root:
+
+```bash
+python -m http.server 8000
+```
+
+Then open:
+
+```text
+http://localhost:8000/app/dashboard.html#method
+```
+
 Run the test suite:
 
 ```bash
